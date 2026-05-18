@@ -15,6 +15,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"agent-base@npm:6":
+  version: 6.0.2
+  resolution: "agent-base@npm:6.0.2"
+  dependencies:
+    debug: 4
+  checksum: e77eff83e1308883118c7b6a866974dd4ef6be32ef7c91625d5337b13addb5699075c338942f5ecf598d7e5d179b81bf9c9fc644dfb9ca2db0facd9e6bf1238d
+  languageName: node
+  linkType: hard
+
 "any-promise@npm:^1.1.0":
   version: 1.3.0
   resolution: "any-promise@npm:1.3.0"
@@ -43,14 +52,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.15.0":
-  version: 1.15.0
-  resolution: "axios@npm:1.15.0"
+"axios@npm:^1.15.2":
+  version: 1.16.1
+  resolution: "axios@npm:1.16.1"
   dependencies:
-    follow-redirects: ^1.15.11
+    follow-redirects: ^1.16.0
     form-data: ^4.0.5
+    https-proxy-agent: ^5.0.1
     proxy-from-env: ^2.1.0
-  checksum: 5ad0bcc5a0ab2ec108d93a11b565c469a133cb31624b9bd6abc80cc0434dbc843be1c51776251434b2eb699afee70418bc4b06834542cecf4e707c8de72732fb
+  checksum: 4ca2fe52863ab05c1d07ed9e7b79c2882e362c26e5b7cb74581da283f5c35d4aca7be4ced5e754f77524b697c8dd231a14bf6b216efc3fa554da4eb8962a83e2
   languageName: node
   linkType: hard
 
@@ -149,6 +159,18 @@ __metadata:
   version: 2.0.1
   resolution: "copy-to@npm:2.0.1"
   checksum: a34eb9de0338aa0283208a0904e1572f450cbdf0969d6958ddd71ffa42b3eec91fa81196fe248d7855a68e2bc3f62124f5d58551e540ac5a8b64d34761484cd2
+  languageName: node
+  linkType: hard
+
+"debug@npm:4":
+  version: 4.4.3
+  resolution: "debug@npm:4.4.3"
+  dependencies:
+    ms: ^2.1.3
+  peerDependenciesMeta:
+    supports-color:
+      optional: true
+  checksum: 70d348ff8ae30bb5d247cda08b64c0154f68e34f55ecbeb4174f97f7468778fdcfe92f2abfa68385d3d88770469dd8a51954d897a622accf6f463bcaf2286515
   languageName: node
   linkType: hard
 
@@ -270,13 +292,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"follow-redirects@npm:^1.15.11":
-  version: 1.15.11
-  resolution: "follow-redirects@npm:1.15.11"
+"follow-redirects@npm:^1.16.0":
+  version: 1.16.0
+  resolution: "follow-redirects@npm:1.16.0"
   peerDependenciesMeta:
     debug:
       optional: true
-  checksum: 5b55ff0fc2a4bc2cf1524bdbf579402b5fd522d22ebbdb883b4ddfac8a727484ea5b7d80316f36d1c574e6394b3b48e360140050f5263047714a724f1ae38832
+  checksum: 3d4556fedad728f84f9854993effff2e4ebab055585f234160b06b1f490ef569c0ae3a489073bfc3a136abbc9983c4c2d457ac667d0dfc7f04e6c0aa1b40f42e
   languageName: node
   linkType: hard
 
@@ -447,6 +469,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"https-proxy-agent@npm:^5.0.1":
+  version: 5.0.1
+  resolution: "https-proxy-agent@npm:5.0.1"
+  dependencies:
+    agent-base: 6
+    debug: 4
+  checksum: 6c9c686235d14d4601ad706eb3d0fe975cd07c056416b2fe62ab5037af4f814c432b73271323289267cd5c322e9dd17fbbeec913f7f7eee46fbdf92e3a0106a8
+  languageName: node
+  linkType: hard
+
 "iconv-lite@npm:0.4.24":
   version: 0.4.24
   resolution: "iconv-lite@npm:0.4.24"
@@ -557,7 +589,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lambda-alb-proxy@workspace:."
   dependencies:
-    axios: ^1.15.0
+    axios: ^1.15.2
     koa: ^2.13.1
     koa-bodyparser: ^4.3.0
     nanoid: ^3.1.22
@@ -614,6 +646,13 @@ __metadata:
   version: 2.0.0
   resolution: "ms@npm:2.0.0"
   checksum: 1a230340cc7f322fbe916783d8c8d60455407c6b7fb7f901d6ee34eb272402302c5c7f070a97b8531245cbb4ca6a0a623f6a128d7e5a5440cefa2c669c0b35bb
+  languageName: node
+  linkType: hard
+
+"ms@npm:^2.1.3":
+  version: 2.1.3
+  resolution: "ms@npm:2.1.3"
+  checksum: 6e721e648a544154d5de4c114b32f573d8027ca8ec505cf6c1105e505986d6ac46934a1256735aa0eece8eb2f5b2a1230503b2dddd3b100f9f016fd8a4f15f33
   languageName: node
   linkType: hard
 
